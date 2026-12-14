@@ -89,6 +89,12 @@
       "name": "OSC Hosted",
       "options": {
         "baseURL": "https://${OSC_LLM_PROJECT}.ai-beta.osc.edu/api",
+        "headers": {
+          "x-osc-user": "{env:USER}",
+          "x-osc-group": "{env:OSC_LLM_PROJECT}",
+          "x-osc-host": "{env:HOSTNAME}",
+          "x-osc-cwd": "{env:PWD}"
+        },
         "apiKey": "{env:OSC_HOSTED_API_KEY}"
       },
       "models": {
